@@ -1,0 +1,4 @@
+title = "campusmind-saas gitleaks config"
+
+[extend]
+useDefault = true
